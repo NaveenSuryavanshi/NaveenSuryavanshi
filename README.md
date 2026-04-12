@@ -63,12 +63,6 @@ I enjoy working with data to uncover insights and build impactful dashboards. I 
 - Object-Oriented Programming  
 - Database Management Systems  
 
----
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Naveensuryavanshi&theme=dark&hide_border=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Naveensuryavanshi&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Naveensuryavanshi&theme=dark&hide_border=false&layout=compact)
 
 ---
 
@@ -79,4 +73,3 @@ I enjoy working with data to uncover insights and build impactful dashboards. I 
 
 ---
 
-![Profile Views](https://visitcount.itsvg.in/api?id=Naveensuryavanshi&icon=0&color=0)
